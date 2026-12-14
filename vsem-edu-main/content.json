@@ -1,0 +1,1904 @@
+{
+  "header": {
+    "logo": "images/vsem-edu-logo.png"
+  },
+  "settings": {
+    "phone": "+77011805553",
+    "hours": "09:00 – 22:00",
+    "deliveryFrom": "400 - 1000KZT",
+    "whatsappNumber": "77011805553",
+    "whatsappMessage": "Здравствуйте! Хочу оформить заказ через сайт",
+    "whatsappButtonText": "Заказать через WhatsApp",
+    "instagramUrl": "https://instagram.com/vsem.edu.korday"
+  },
+  "hero": {
+    "title": "Вкусная еда с быстрой доставкой к вам домой! 🛵",
+    "subtitle": "ВСЕМ ЕДУ — качественные блюда, быстрая доставка, каждый день 09:00–22:00",
+    "buttonText": "Меню",
+    "image": "images/hero-bg.jpeg"
+  },
+  "menu": {
+    "title": "Меню",
+    "subtitle": "Выберите категорию и просмотрите блюда",
+    "categories": [
+      {
+        "id": "pizza",
+        "title": "Пицца",
+        "items": [
+          {
+            "id": "pizza-4-seasons",
+            "title": "4 Сезона",
+            "alt": "4 Сезона",
+            "image": "images/1789815796407-pizza-1789815794708.jpg",
+            "badge": "Хит",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-4-seasons-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3600,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-4-seasons-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4900,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-mexican",
+            "title": "Мексиканская",
+            "alt": "Мексиканская",
+            "image": "images/1789815825170-pizza-1789815824182.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-mexican-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3400,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-mexican-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4950,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-cypa",
+            "title": "Цыпа-цыпа",
+            "alt": "Цыпа-цыпа",
+            "image": "images/1789815845891-pizza-1789815845034.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-cypa-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3100,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-cypa-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4900,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-viola",
+            "title": "Грибная Виола",
+            "alt": "Грибная Виола",
+            "image": "images/1789815862130-pizza-1789815861281.jpg",
+            "badge": "Шеф рекомендует",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-viola-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3400,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-viola-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4800,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-pepperoni",
+            "title": "Пепперони",
+            "alt": "Пепперони",
+            "image": "images/1789815877453-pizza-1789815876579.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-pepperoni-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3100,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-pepperoni-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4400,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-alfredo",
+            "title": "Альфредо",
+            "alt": "Альфредо",
+            "image": "images/1789816363962-pizza-1789816362998.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-alfredo-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3350,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-alfredo-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4900,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-seafood",
+            "title": "Дары моря",
+            "alt": "Дары моря",
+            "image": "images/1789816049975-pizza-1789816048897.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-seafood-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3800,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-seafood-2",
+                "name": "40 см",
+                "description": "",
+                "price": 5800,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-assorti",
+            "title": "Ассорти",
+            "alt": "Ассорти",
+            "image": "images/1789816061978-pizza-1789816061286.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-assorti-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3600,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-assorti-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4950,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-sicilia",
+            "title": "Сицилия",
+            "alt": "Сицилия",
+            "image": "images/1789816083605-pizza-1789816082802.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-sicilia-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3700,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-sicilia-2",
+                "name": "40 см",
+                "description": "",
+                "price": 5400,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-cheeseburger",
+            "title": "Чизбургер",
+            "alt": "Чизбургер",
+            "image": "images/1789816101008-pizza-1789816100276.jpg",
+            "badge": "Шеф рекомендует",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-cheeseburger-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3950,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-cheeseburger-2",
+                "name": "40 см",
+                "description": "",
+                "price": 5850,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-hunter",
+            "title": "Охотничья",
+            "alt": "Охотничья",
+            "image": "images/1789816125788-pizza-1789816124930.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-hunter-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3400,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-hunter-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4700,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-turkish",
+            "title": "Турецкий гамбит",
+            "alt": "Турецкий гамбит",
+            "image": "images/1789816137979-pizza-1789816137255.jpg",
+            "badge": "Хит",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-turkish-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3700,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-turkish-2",
+                "name": "40 см",
+                "description": "",
+                "price": 5300,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-tropicana",
+            "title": "Тропикана",
+            "alt": "Тропикана",
+            "image": "images/1789816150939-pizza-1789816150238.jpg",
+            "badge": "Хит",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-tropicana-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3300,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-tropicana-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4300,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "pizza-margherita",
+            "title": "Маргарита",
+            "alt": "Маргарита",
+            "image": "images/1794991441240-pizza-1794991439098.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pizza-margherita-1",
+                "name": "30 см",
+                "description": "",
+                "price": 3350,
+                "inStock": true
+              },
+              {
+                "optionId": "pizza-margherita-2",
+                "name": "40 см",
+                "description": "",
+                "price": 4000,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sets",
+        "title": "🔥 Сеты",
+        "items": [
+          {
+            "id": "set-no1",
+            "title": "Сет №1",
+            "alt": "Сет №1",
+            "image": "images/set1.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "set-no1-1",
+                "name": "Сет №1",
+                "description": "40 шт",
+                "price": 11000,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "set-no2",
+            "title": "Сет №2",
+            "alt": "Сет №2",
+            "image": "images/set2.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "set-no2-1",
+                "name": "Сет №2",
+                "description": "",
+                "price": 12000,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "set-cypa",
+            "title": "Сет Цыпа-цыпа",
+            "alt": "Сет Цыпа-цыпа",
+            "image": "images/set3.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "set-cypa-1",
+                "name": "Сет Цыпа-цыпа",
+                "description": "Пицца, крылышки, наггетсы, картофель фри, соусы, напиток",
+                "price": 8600,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "set-premium",
+            "title": "Сет Premium",
+            "alt": "Сет Premium",
+            "image": "images/set4.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "set-premium-1",
+                "name": "Сет Premium",
+                "description": "",
+                "price": 14000,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "set-birthday",
+            "title": "Сет Happy Birthday",
+            "alt": "Сет Happy Birthday",
+            "image": "images/set5.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "set-birthday-1",
+                "name": "Сет Happy Birthday",
+                "description": "2 пиццы, роллы, наггетсы, картофель фри, соусы",
+                "price": 10000,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "set-chicken-cheese",
+            "title": "Сет Чикен Чиз",
+            "alt": "Сет Чикен Чиз",
+            "image": "images/1794403498325-sets-1794403496606.jpg",
+            "badge": "Новинка",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "set-chicken-cheese-1",
+                "name": "Сет Чикен Чиз",
+                "description": "Наггетсы 10 шт, сырные палочки 1 п., пицца сырная 30 см 1 шт, жареный ролл с курицей 8 шт, коку маки 8 шт, курочка по-сеульски 1 п.",
+                "price": 10000,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "maki",
+        "title": "Суши-роллы",
+        "items": [
+          {
+            "id": "maki-more",
+            "title": "Суши и роллы — полный прайс",
+            "alt": "Суши и роллы — полный прайс",
+            "image": "images/sushi1.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-philadelphia-1",
+                "name": "Филадельфия",
+                "description": "",
+                "price": 3100,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-02",
+                "name": "Филадельфия чиз",
+                "description": "",
+                "price": 3300,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-philadelphia-light-1",
+                "name": "Филадельфия лайт",
+                "description": "",
+                "price": 3000,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-philadelphia-eel-1",
+                "name": "Филадельфия с угрем",
+                "description": "",
+                "price": 3100,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-05",
+                "name": "Саке магуро",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-california-crab-1",
+                "name": "Калифорния с крабом",
+                "description": "",
+                "price": 2800,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-07",
+                "name": "Калифорния эби темпура",
+                "description": "",
+                "price": 3100,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-08",
+                "name": "Калифорния с креветкой",
+                "description": "",
+                "price": 3000,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-uramaki-1",
+                "name": "Уромаки эби",
+                "description": "",
+                "price": 3600,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-10",
+                "name": "Детский ролл Бамбл Бомбер",
+                "description": "",
+                "price": 2600,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-11",
+                "name": "Филадельфия Саммер Хот",
+                "description": "",
+                "price": 3500,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "price-sushi-12",
+                "name": "Калифорния Саммер Хот с креветкой",
+                "description": "",
+                "price": 3500,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "price-sushi-13",
+                "name": "Запечённый с угрем",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-salmon-1",
+                "name": "Запечённый с семгой",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-chicken-1",
+                "name": "Запечённый с курицей",
+                "description": "",
+                "price": 2700,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-shrimp-1",
+                "name": "Запечённый с креветкой",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-crab-1",
+                "name": "Запечённый с крабом",
+                "description": "",
+                "price": 2700,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "price-sushi-18",
+                "name": "Запечённый ролл с мидиями",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              }
+            ],
+            "priceList": true
+          },
+          {
+            "id": "maki-smoked-salmon",
+            "title": "Маки ролл с копчёной семгой",
+            "alt": "Маки ролл с копчёной семгой",
+            "image": "images/1794389985919-sushi-1794389983995.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-smoked-salmon-1",
+                "name": "Маки ролл с копчёной семгой",
+                "description": "",
+                "price": 1600,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-chuka",
+            "title": "Маки ролл с чукой",
+            "alt": "Маки ролл с чукой",
+            "image": "images/1794390002806-sushi-1794390001750.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-chuka-1",
+                "name": "Маки ролл с чукой",
+                "description": "",
+                "price": 1900,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-philadelphia",
+            "title": "Филадельфия",
+            "alt": "Филадельфия",
+            "image": "images/1794390016049-sushi-1794390015524.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-philadelphia-1",
+                "name": "Филадельфия",
+                "description": "",
+                "price": 3100,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-uramaki",
+            "title": "Уромаки эби",
+            "alt": "Уромаки эби",
+            "image": "images/1794390025629-sushi-1794390025011.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-uramaki-1",
+                "name": "Уромаки эби",
+                "description": "",
+                "price": 3600,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-black-pearl",
+            "title": "Чёрная жемчужина",
+            "alt": "Чёрная жемчужина",
+            "image": "images/1794390038414-sushi-1794390037856.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-black-pearl-1",
+                "name": "Чёрная жемчужина",
+                "description": "",
+                "price": 3800,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-california-crab",
+            "title": "Калифорния с крабом (снежный краб)",
+            "alt": "Калифорния с крабом (снежный краб)",
+            "image": "images/1794390048804-sushi-1794390048149.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-california-crab-1",
+                "name": "Калифорния с крабом (снежный краб)",
+                "description": "",
+                "price": 2800,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-philadelphia-light",
+            "title": "Филадельфия лайт",
+            "alt": "Филадельфия лайт",
+            "image": "images/1794390059567-sushi-1794390059033.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-philadelphia-light-1",
+                "name": "Филадельфия лайт",
+                "description": "",
+                "price": 3000,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "maki-philadelphia-eel",
+            "title": "Филадельфия с угрем",
+            "alt": "Филадельфия с угрем",
+            "image": "images/1794390070752-sushi-1794390070067.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-philadelphia-eel-1",
+                "name": "Филадельфия с угрем",
+                "description": "",
+                "price": 3100,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "baked",
+        "title": "Запечённые роллы",
+        "items": [
+          {
+            "id": "baked-more",
+            "title": "Суши и роллы — полный прайс",
+            "alt": "Суши и роллы — полный прайс",
+            "image": "images/sushi1.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "maki-philadelphia-1",
+                "name": "Филадельфия",
+                "description": "",
+                "price": 3100,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-02",
+                "name": "Филадельфия чиз",
+                "description": "",
+                "price": 3300,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-philadelphia-light-1",
+                "name": "Филадельфия лайт",
+                "description": "",
+                "price": 3000,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-philadelphia-eel-1",
+                "name": "Филадельфия с угрем",
+                "description": "",
+                "price": 3100,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-05",
+                "name": "Саке магуро",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-california-crab-1",
+                "name": "Калифорния с крабом",
+                "description": "",
+                "price": 2800,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-07",
+                "name": "Калифорния эби темпура",
+                "description": "",
+                "price": 3100,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-08",
+                "name": "Калифорния с креветкой",
+                "description": "",
+                "price": 3000,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "maki-uramaki-1",
+                "name": "Уромаки эби",
+                "description": "",
+                "price": 3600,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-10",
+                "name": "Детский ролл Бамбл Бомбер",
+                "description": "",
+                "price": 2600,
+                "inStock": true,
+                "group": "Суши-роллы"
+              },
+              {
+                "optionId": "price-sushi-11",
+                "name": "Филадельфия Саммер Хот",
+                "description": "",
+                "price": 3500,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "price-sushi-12",
+                "name": "Калифорния Саммер Хот с креветкой",
+                "description": "",
+                "price": 3500,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "price-sushi-13",
+                "name": "Запечённый с угрем",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-salmon-1",
+                "name": "Запечённый с семгой",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-chicken-1",
+                "name": "Запечённый с курицей",
+                "description": "",
+                "price": 2700,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-shrimp-1",
+                "name": "Запечённый с креветкой",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "baked-crab-1",
+                "name": "Запечённый с крабом",
+                "description": "",
+                "price": 2700,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              },
+              {
+                "optionId": "price-sushi-18",
+                "name": "Запечённый ролл с мидиями",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Запечённые роллы"
+              }
+            ],
+            "priceList": true
+          },
+          {
+            "id": "baked-chicken",
+            "title": "Запечённый ролл с курицей",
+            "alt": "Запечённый ролл с курицей",
+            "image": "images/1794389901309-sushi-1794389900575.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "baked-chicken-1",
+                "name": "Запечённый ролл с курицей",
+                "description": "",
+                "price": 2700,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "baked-shrimp",
+            "title": "Запечённый ролл с креветками",
+            "alt": "Запечённый ролл с креветками",
+            "image": "images/1794389919490-sushi-1794389918576.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "baked-shrimp-1",
+                "name": "Запечённый ролл с креветками",
+                "description": "",
+                "price": 2900,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "baked-salmon",
+            "title": "Запечённый ролл с семгой",
+            "alt": "Запечённый ролл с семгой",
+            "image": "images/1794389966040-sushi-1794389965170.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "baked-salmon-1",
+                "name": "Запечённый ролл с семгой",
+                "description": "",
+                "price": 2900,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "baked-crab",
+            "title": "Запечённый ролл с крабом",
+            "alt": "Запечённый ролл с крабом",
+            "image": "images/1794389948932-sushi-1794389947928.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "baked-crab-1",
+                "name": "Запечённый ролл с крабом",
+                "description": "",
+                "price": 2700,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fried",
+        "title": "Жареные роллы",
+        "items": [
+          {
+            "id": "fried-price",
+            "title": "Жареные роллы",
+            "alt": "Жареные роллы",
+            "image": "images/sushi2.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "fried-price-1",
+                "name": "Жареный с креветкой",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Рис снаружи"
+              },
+              {
+                "optionId": "fried-price-2",
+                "name": "Жареный с угрем",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Рис снаружи"
+              },
+              {
+                "optionId": "fried-price-3",
+                "name": "Жареный с курицей",
+                "description": "",
+                "price": 2700,
+                "inStock": true,
+                "group": "Рис снаружи"
+              },
+              {
+                "optionId": "fried-price-4",
+                "name": "Жареный с семгой",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Рис снаружи"
+              },
+              {
+                "optionId": "fried-price-5",
+                "name": "Жареный снежный краб",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Рис снаружи"
+              },
+              {
+                "optionId": "fried-price-6",
+                "name": "Темпура с креветкой",
+                "description": "",
+                "price": 3900,
+                "inStock": true,
+                "group": "Нори снаружи"
+              },
+              {
+                "optionId": "fried-price-7",
+                "name": "Темпура с угрем",
+                "description": "",
+                "price": 3000,
+                "inStock": true,
+                "group": "Нори снаружи"
+              },
+              {
+                "optionId": "fried-price-8",
+                "name": "Темпура Цезарь",
+                "description": "",
+                "price": 2900,
+                "inStock": true,
+                "group": "Нори снаружи"
+              },
+              {
+                "optionId": "fried-price-9",
+                "name": "Темпура с семгой",
+                "description": "",
+                "price": 3000,
+                "inStock": true,
+                "group": "Нори снаружи"
+              },
+              {
+                "optionId": "fried-price-10",
+                "name": "Темпура снежный краб",
+                "description": "",
+                "price": 2800,
+                "inStock": true,
+                "group": "Нори снаружи"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tubes",
+        "title": "Суши (тубусы)",
+        "items": [
+          {
+            "id": "tubes-price",
+            "title": "Суши (тубусы)",
+            "alt": "Суши (тубусы)",
+            "image": "images/sushi3.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "tubes-price-1",
+                "name": "Филадельфия",
+                "description": "",
+                "price": 4500,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-2",
+                "name": "Филадельфия в круговую",
+                "description": "",
+                "price": 5300,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-3",
+                "name": "Калифорния с крабом",
+                "description": "",
+                "price": 4100,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-4",
+                "name": "Калифорния с креветкой",
+                "description": "",
+                "price": 4400,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-5",
+                "name": "Темпура с креветкой",
+                "description": "",
+                "price": 4400,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-6",
+                "name": "Темпура с угрем",
+                "description": "",
+                "price": 4400,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-7",
+                "name": "Темпура Цезарь",
+                "description": "",
+                "price": 4300,
+                "inStock": true
+              },
+              {
+                "optionId": "tubes-price-8",
+                "name": "Темпура с семгой",
+                "description": "",
+                "price": 4400,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "hotdog",
+        "title": "Ролл Хот-дог",
+        "items": [
+          {
+            "id": "hotdog-price",
+            "title": "Ролл хот-дог",
+            "alt": "Ролл хот-дог",
+            "image": "images/roll-hotdog.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "hotdog-price-1",
+                "name": "Хот-дог темпура снежный краб",
+                "description": "",
+                "price": 2750,
+                "inStock": true
+              },
+              {
+                "optionId": "hotdog-price-2",
+                "name": "Хот-дог темпура Чикен",
+                "description": "",
+                "price": 2950,
+                "inStock": true
+              },
+              {
+                "optionId": "hotdog-price-3",
+                "name": "Хот-дог темпура с угрем",
+                "description": "",
+                "price": 2950,
+                "inStock": true
+              },
+              {
+                "optionId": "hotdog-price-4",
+                "name": "Хот-дог темпура с семгой",
+                "description": "",
+                "price": 2950,
+                "inStock": true
+              },
+              {
+                "optionId": "hotdog-price-5",
+                "name": "Хот-дог темпура с креветками",
+                "description": "",
+                "price": 2950,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fastfood",
+        "title": "Фаст-фуд",
+        "items": [
+          {
+            "id": "fastfood-price",
+            "title": "Фаст-фуд",
+            "alt": "Фаст-фуд",
+            "image": "images/fastfood.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "fastfood-price-1",
+                "name": "Крылья Биг (3 шт)",
+                "description": "",
+                "price": 1500,
+                "inStock": true
+              },
+              {
+                "optionId": "fastfood-price-2",
+                "name": "Фри",
+                "description": "",
+                "price": 850,
+                "inStock": true
+              },
+              {
+                "optionId": "fastfood-price-3",
+                "name": "Сырные палочки",
+                "description": "",
+                "price": 1500,
+                "inStock": true
+              },
+              {
+                "optionId": "fastfood-price-4",
+                "name": "Хычины со сметаной",
+                "description": "",
+                "price": 1700,
+                "inStock": true
+              },
+              {
+                "optionId": "fastfood-price-5",
+                "name": "Бургер Мак Чикен",
+                "description": "",
+                "price": 1800,
+                "inStock": true
+              },
+              {
+                "optionId": "fastfood-price-6",
+                "name": "Бургер Мак Чикен Биг",
+                "description": "",
+                "price": 2200,
+                "inStock": true
+              },
+              {
+                "optionId": "fastfood-price-7",
+                "name": "Наггетсы",
+                "description": "",
+                "price": 1900,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pasta",
+        "title": "Пасты",
+        "items": [
+          {
+            "id": "pasta-price",
+            "title": "Пасты",
+            "alt": "Пасты",
+            "image": "images/pasta.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "pasta-price-1",
+                "name": "Паста с курицей и грибами",
+                "description": "",
+                "price": 2500,
+                "inStock": true
+              },
+              {
+                "optionId": "pasta-price-2",
+                "name": "Паста с семгой в сливочном соусе",
+                "description": "",
+                "price": 2800,
+                "inStock": true
+              },
+              {
+                "optionId": "pasta-price-3",
+                "name": "Паста с морепродуктами",
+                "description": "",
+                "price": 2800,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "soups",
+        "title": "Супы",
+        "items": [
+          {
+            "id": "soups-price",
+            "title": "Супы",
+            "alt": "Супы",
+            "image": "images/soups.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "soups-price-1",
+                "name": "Солянка",
+                "description": "",
+                "price": 1950,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-2",
+                "name": "Красный борщ",
+                "description": "",
+                "price": 1600,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-3",
+                "name": "Харчо",
+                "description": "",
+                "price": 1800,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-4",
+                "name": "Мампар",
+                "description": "",
+                "price": 1800,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-5",
+                "name": "Крем-суп овощной",
+                "description": "",
+                "price": 1650,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-6",
+                "name": "Рамен с мясом",
+                "description": "",
+                "price": 2300,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-7",
+                "name": "Рамен с морепродуктами",
+                "description": "",
+                "price": 2500,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-8",
+                "name": "Рамен с курицей и токпокки",
+                "description": "",
+                "price": 2100,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-9",
+                "name": "Том-ям королевский",
+                "description": "",
+                "price": 3500,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-10",
+                "name": "Уха купеческая",
+                "description": "",
+                "price": 2000,
+                "inStock": true
+              },
+              {
+                "optionId": "soups-price-11",
+                "name": "Окрошка",
+                "description": "",
+                "price": 1600,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "garnish",
+        "title": "Гарниры",
+        "items": [
+          {
+            "id": "garnish-price",
+            "title": "Гарниры",
+            "alt": "Гарниры",
+            "image": "images/garniry.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "garnish-price-1",
+                "name": "Цветная капуста в кляре",
+                "description": "",
+                "price": 1000,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-2",
+                "name": "Овощи гриль",
+                "description": "",
+                "price": 1600,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-3",
+                "name": "Гречка",
+                "description": "",
+                "price": 500,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-4",
+                "name": "Кускус",
+                "description": "",
+                "price": 950,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-5",
+                "name": "Киноа",
+                "description": "",
+                "price": 900,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-6",
+                "name": "Пюре сливочное",
+                "description": "",
+                "price": 900,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-7",
+                "name": "Рис",
+                "description": "",
+                "price": 400,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-8",
+                "name": "Рис с овощами",
+                "description": "",
+                "price": 1500,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-9",
+                "name": "Нут",
+                "description": "",
+                "price": 800,
+                "inStock": true
+              },
+              {
+                "optionId": "garnish-price-10",
+                "name": "Фри",
+                "description": "",
+                "price": 850,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "second",
+        "title": "Вторые блюда",
+        "items": [
+          {
+            "id": "second-price",
+            "title": "Вторые блюда",
+            "alt": "Вторые блюда",
+            "image": "images/1788019603460-salads-1788019602093.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "second-price-1",
+                "name": "Манты с джусаем",
+                "description": "",
+                "price": 1650,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-2",
+                "name": "Манты рубленые с мясом",
+                "description": "",
+                "price": 1700,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-3",
+                "name": "Котлеты с пюре",
+                "description": "",
+                "price": 1900,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-4",
+                "name": "Наггетсы под сливочным соусом",
+                "description": "",
+                "price": 2300,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-5",
+                "name": "Фри с мясом",
+                "description": "",
+                "price": 2700,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-6",
+                "name": "Курица су-вид с моцареллой и гречневым пюре с цветной капустой",
+                "description": "",
+                "price": 2600,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-7",
+                "name": "Бефстроганов",
+                "description": "",
+                "price": 2600,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-8",
+                "name": "Медальоны из антрекота говядины с овощами гриль",
+                "description": "",
+                "price": 4000,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-9",
+                "name": "Медальоны из бон-филе под сливочно-грибным соусом",
+                "description": "",
+                "price": 4100,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-10",
+                "name": "Медальоны из бон-филе с овощами гриль",
+                "description": "",
+                "price": 4100,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-11",
+                "name": "Куриные медальоны с картофелем",
+                "description": "",
+                "price": 2600,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-12",
+                "name": "Фунчоза с мясом по-сычуаньски",
+                "description": "",
+                "price": 2500,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-13",
+                "name": "Курица в кисло-сладком соусе с рисом",
+                "description": "",
+                "price": 2300,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-14",
+                "name": "Пельмени курица-сыр",
+                "description": "",
+                "price": 1700,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-15",
+                "name": "Филе судака в панировке под белым лимонным соусом",
+                "description": "",
+                "price": 2500,
+                "inStock": true
+              },
+              {
+                "optionId": "second-price-16",
+                "name": "Жульен",
+                "description": "",
+                "price": 2600,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "salads",
+        "title": "Салаты",
+        "items": [
+          {
+            "id": "salads-price",
+            "title": "Салаты",
+            "alt": "Салаты",
+            "image": "images/salads.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "salads-price-1",
+                "name": "Хрустящий баклажан",
+                "description": "",
+                "price": 1900,
+                "inStock": true
+              },
+              {
+                "optionId": "salads-price-2",
+                "name": "Фунчоза с морепродуктами",
+                "description": "",
+                "price": 2700,
+                "inStock": true
+              },
+              {
+                "optionId": "salads-price-3",
+                "name": "Греческий с фетой",
+                "description": "",
+                "price": 1700,
+                "inStock": true
+              },
+              {
+                "optionId": "salads-price-4",
+                "name": "Цезарь с креветками",
+                "description": "",
+                "price": 2300,
+                "inStock": true
+              },
+              {
+                "optionId": "salads-price-5",
+                "name": "Цезарь с курицей фьюжн",
+                "description": "",
+                "price": 2000,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bowls",
+        "title": "Боулы",
+        "items": [
+          {
+            "id": "bowls-price",
+            "title": "Боулы",
+            "alt": "Боулы",
+            "image": "images/salads.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "bowls-price-1",
+                "name": "Боул с тунцом",
+                "description": "",
+                "price": 2500,
+                "inStock": true
+              },
+              {
+                "optionId": "bowls-price-2",
+                "name": "Боул Цезарь",
+                "description": "",
+                "price": 2400,
+                "inStock": true
+              },
+              {
+                "optionId": "bowls-price-3",
+                "name": "Боул Ассорти",
+                "description": "",
+                "price": 2000,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "detox",
+        "title": "Детокс и напитки",
+        "items": [
+          {
+            "id": "detox-chia",
+            "title": "Детокс с чиа",
+            "alt": "Детокс с чиа",
+            "image": "images/detox.jpeg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "detox-chia-1",
+                "name": "Шпинат чиа",
+                "description": "",
+                "price": 950,
+                "inStock": true
+              },
+              {
+                "optionId": "detox-chia-2",
+                "name": "Манго чиа маракуйя",
+                "description": "",
+                "price": 1100,
+                "inStock": true
+              },
+              {
+                "optionId": "detox-chia-3",
+                "name": "Апельсин чиа",
+                "description": "",
+                "price": 850,
+                "inStock": true
+              },
+              {
+                "optionId": "detox-chia-4",
+                "name": "Яблоко-груша чиа",
+                "description": "",
+                "price": 800,
+                "inStock": true
+              },
+              {
+                "optionId": "detox-chia-5",
+                "name": "Лимон чиа киви",
+                "description": "",
+                "price": 850,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "drink-beet",
+            "title": "Микс: свекла, яблоко, лимон",
+            "alt": "Микс: свекла, яблоко, лимон",
+            "image": "images/1794389828780-salads-1794389827292.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "drink-beet-1",
+                "name": "Микс: свекла, яблоко, лимон",
+                "description": "",
+                "price": 800,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "drink-lemon-apple",
+            "title": "Микс: лимон, яблоко",
+            "alt": "Микс: лимон, яблоко",
+            "image": "images/1794389843901-salads-1794389843071.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "drink-lemon-apple-1",
+                "name": "Микс: лимон, яблоко",
+                "description": "",
+                "price": 850,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "drink-carrot",
+            "title": "Микс: морковь, апельсин, ананас, манго",
+            "alt": "Микс: морковь, апельсин, ананас, манго",
+            "image": "images/1794389852026-salads-1794389851362.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "drink-carrot-1",
+                "name": "Микс: морковь, апельсин, ананас, манго",
+                "description": "",
+                "price": 950,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "drink-milk-date",
+            "title": "Микс: молоко, курага, миндаль, банан",
+            "alt": "Микс: молоко, курага, миндаль, банан",
+            "image": "images/1794389863863-salads-1794389863174.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "drink-milk-date-1",
+                "name": "Микс: молоко, курага, миндаль, банан",
+                "description": "",
+                "price": 1050,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "drink-milk-prune",
+            "title": "Микс: молоко, чернослив, чиа, яблоко",
+            "alt": "Микс: молоко, чернослив, чиа, яблоко",
+            "image": "images/1794389871015-salads-1794389870224.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "drink-milk-prune-1",
+                "name": "Микс: молоко, чернослив, чиа, яблоко",
+                "description": "",
+                "price": 1050,
+                "inStock": true
+              }
+            ]
+          },
+          {
+            "id": "drink-spinach",
+            "title": "Микс: шпинат, огурец, яблоко, банан, киви",
+            "alt": "Микс: шпинат, огурец, яблоко, банан, киви",
+            "image": "images/1794389877128-salads-1794389876396.jpg",
+            "badge": "",
+            "inStock": true,
+            "options": [
+              {
+                "optionId": "drink-spinach-1",
+                "name": "Микс: шпинат, огурец, яблоко, банан, киви",
+                "description": "",
+                "price": 950,
+                "inStock": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Instagram",
+    "subtitle": "Реальные отзывы из Instagram",
+    "buttonText": "подробнее в инсте",
+    "images": [
+      "images/review1.jpeg",
+      "images/review2.jpeg",
+      "images/review3.jpeg",
+      "images/review4.jpeg",
+      "images/review5.jpeg",
+      "images/review6.jpeg",
+      "images/review7.jpeg",
+      "images/review8.jpeg",
+      "images/review9.jpeg",
+      "images/review10.jpeg",
+      "images/review11.jpeg",
+      "images/review12.jpeg",
+      "images/review13.jpeg",
+      "images/review14.jpeg",
+      "images/review15.jpeg",
+      "images/review16.jpeg",
+      "images/review17.jpeg",
+      "images/review18.jpeg",
+      "images/review19.jpeg",
+      "images/review20.jpeg",
+      "images/review21.jpeg",
+      "images/review22.jpeg"
+    ]
+  },
+  "footer": {
+    "logo": "images/Всем-еду(Прозрачный-фон).png",
+    "copyright": "©️ 2026 ВСЕМ ЕДУ. Все права защищены."
+  }
+}
